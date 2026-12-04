@@ -1,0 +1,11 @@
+manager,field_semantics,agree_if_flag,agree_if_true_rec,rows_missing_rec
+BlackRock,with/against flag,0.9992,0.9402,4
+Capital Group,with/against flag,1.0,0.9301,6
+Dimensional,with/against flag,0.9988,0.8471,11
+Fidelity,with/against flag,0.9998,0.9401,5
+Invesco,with/against flag,0.9998,0.9475,5
+JPMorgan,with/against flag,0.9979,0.8937,1
+Schwab,with/against flag,0.9998,0.9304,12
+State Street,with/against flag,0.9998,0.9244,7
+T. Rowe Price,with/against flag,1.0,0.8579,2
+Vanguard,with/against flag,0.9997,0.9434,7

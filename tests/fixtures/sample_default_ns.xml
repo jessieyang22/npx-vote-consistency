@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<proxyVoteTable xmlns="http://www.sec.gov/edgar/document/npxproxy/informationtable">
+  <proxyTable>
+    <issuerName>Example Corp</issuerName><cusip>111111111</cusip><isin>US1111111111</isin>
+    <meetingDate>6/25/2026</meetingDate>
+    <voteDescription>Advisory vote to approve the compensation of our named executive officers.</voteDescription>
+    <voteCategories><voteCategory><categoryType>SECTION 14A SAY-ON-PAY VOTES</categoryType></voteCategory></voteCategories>
+    <voteSource>ISSUER</voteSource><sharesVoted>1000.000000</sharesVoted>
+    <vote><voteRecord><howVoted>FOR</howVoted><sharesVoted>1000.000000</sharesVoted><managementRecommendation>FOR</managementRecommendation></voteRecord></vote>
+    <voteSeries>S000000001</voteSeries>
+  </proxyTable>
+  <proxyTable>
+    <issuerName>Example Corp</issuerName><cusip>111111111</cusip>
+    <meetingDate>6/25/2026</meetingDate>
+    <voteDescription>Advisory vote to approve the compensation of our named executive officers.</voteDescription>
+    <voteCategories><voteCategory><categoryType>SECTION 14A SAY-ON-PAY VOTES</categoryType></voteCategory></voteCategories>
+    <voteSource>ISSUER</voteSource><sharesVoted>50.000000</sharesVoted>
+    <vote><voteRecord><howVoted>AGAINST</howVoted><sharesVoted>50.000000</sharesVoted><managementRecommendation>AGAINST</managementRecommendation></voteRecord></vote>
+    <voteSeries>S000000001</voteSeries>
+  </proxyTable>
+  <proxyTable>
+    <issuerName>Example Corp</issuerName><cusip>111111111</cusip>
+    <meetingDate>6/25/2026</meetingDate>
+    <voteDescription>Report on political spending.</voteDescription>
+    <voteCategories><voteCategory><categoryType>OTHER SOCIAL ISSUES</categoryType></voteCategory><voteCategory><categoryType>CORPORATE GOVERNANCE</categoryType></voteCategory></voteCategories>
+    <voteSource>SECURITY HOLDER</voteSource><sharesVoted>1000.000000</sharesVoted>
+    <vote>
+      <voteRecord><howVoted>Takenoaction</howVoted><sharesVoted>10.000000</sharesVoted><managementRecommendation>NONE</managementRecommendation></voteRecord>
+      <voteRecord><howVoted>FOR</howVoted><sharesVoted>990.000000</sharesVoted><managementRecommendation>AGAINST</managementRecommendation></voteRecord>
+    </vote>
+    <voteSeries>S000000002</voteSeries>
+  </proxyTable>
+</proxyVoteTable>

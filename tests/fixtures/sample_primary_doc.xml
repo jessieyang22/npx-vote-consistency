@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/npx" xmlns:com="http://www.sec.gov/edgar/common">
+  <headerData>
+    <submissionType>N-PX</submissionType>
+    <filerInfo>
+      <registrantType>RMIC</registrantType>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <filer>
+        <issuerCredentials>
+          <cik>0000080257</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+      <flags>
+        <overrideInternetFlag>false</overrideInternetFlag>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+      </flags>
+      <investmentCompanyType>N-1A</investmentCompanyType>
+      <periodOfReport>06/30/2026</periodOfReport>
+    </filerInfo>
+    <seriesClass>
+      <reportSeriesClass>
+        <rptIncludeAllSeriesFlag>true</rptIncludeAllSeriesFlag>
+      </reportSeriesClass>
+    </seriesClass>
+  </headerData>
+  <formData>
+    <coverPage>
+      <yearOrQuarter>YEAR</yearOrQuarter>
+      <reportCalendarYear>2026</reportCalendarYear>
+      <reportingPerson>
+        <name>T. Rowe Price Growth Stock Fund, Inc.</name>
+        <phoneNumber>(410) 345-2000</phoneNumber>
+        <address>
+          <com:street1>1307 Point Street</com:street1>
+          <com:city>Baltimore</com:city>
+          <com:stateOrCountry>MD</com:stateOrCountry>
+          <com:zipCode>21231</com:zipCode>
+        </address>
+      </reportingPerson>
+      <reportInfo>
+        <reportType>FUND VOTING REPORT</reportType>
+      </reportInfo>
+      <fileNumber>811-00579</fileNumber>
+      <explanatoryInformation>
+        <explanatoryChoice>N</explanatoryChoice>
+      </explanatoryInformation>
+    </coverPage>
+    <summaryPage>
+      <otherIncludedManagersCount>0</otherIncludedManagersCount>
+    </summaryPage>
+    <seriesPage>
+      <seriesCount>1</seriesCount>
+      <seriesDetails>
+        <seriesReports>
+          <idOfSeries>S000002087</idOfSeries>
+          <nameOfSeries>T. Rowe Price Growth Stock Fund</nameOfSeries>
+          <leiOfSeries>549300OJ8IWU7COPZY12</leiOfSeries>
+        </seriesReports>
+      </seriesDetails>
+    </seriesPage>
+    <signaturePage>
+      <reportingPerson>T. Rowe Price Growth Stock Fund, Inc.</reportingPerson>
+      <txSignature>David Oestreicher</txSignature>
+      <txPrintedSignature>David Oestreicher</txPrintedSignature>
+      <txTitle>Principal Executive Officer</txTitle>
+      <txAsOfDate>08/06/2026</txAsOfDate>
+    </signaturePage>
+  </formData>
+</edgarSubmission>

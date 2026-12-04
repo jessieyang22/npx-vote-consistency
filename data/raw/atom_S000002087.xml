@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <company-info>
+      <addresses>
+        <address type="mailing">
+          <city>BALTIMORE</city>
+          <state>MD</state>
+          <street1>1307 POINT STREET</street1>
+          <zip>21231</zip>
+        </address>
+        <address type="business">
+          <city>BALTIMORE</city>
+          <phone>410-345-2000</phone>
+          <state>MD</state>
+          <street1>1307 POINT STREET</street1>
+          <zip>21231</zip>
+        </address>
+      </addresses>
+      <cik>0000080257</cik>
+      <cik-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000080257&amp;owner=include&amp;count=40</cik-href>
+      <conformed-name>T. Rowe Price Growth Stock Fund, Inc.</conformed-name>
+      <fiscal-year-end>1231</fiscal-year-end>
+      <formerly-names count="1">
+        <names>
+          <date>2005-10-03</date>
+          <name>PRICE T ROWE GROWTH STOCK FUND INC</name>
+        </names>
+      </formerly-names>
+      <state-location>MD</state-location>
+      <state-location-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;State=MD&amp;owner=include&amp;count=40</state-location-href>
+      <state-of-incorporation>MD</state-of-incorporation>
+    </company-info>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001193125-26-372935</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-08-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000119312526372935/0001193125-26-372935-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>261335016</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>685 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001193125-26-372935</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000119312526372935/0001193125-26-372935-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-08-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001193125-26-372935  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 685 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2026-08-28T11:10:43-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001193125-25-192014</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-08-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000119312525192014/0001193125-25-192014-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>251276387</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>568 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001193125-25-192014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000119312525192014/0001193125-25-192014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-08-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001193125-25-192014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 568 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2025-08-29T08:58:12-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001021408-24-007142</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-09-03</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000102140824007142/0001021408-24-007142-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>241272052</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>843 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021408-24-007142</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000102140824007142/0001021408-24-007142-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-09-03 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021408-24-007142  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 843 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2024-09-03T08:04:37-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001193125-23-225685</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000119312523225685/0001193125-23-225685-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>231227176</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>143 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001193125-23-225685</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000119312523225685/0001193125-23-225685-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001193125-23-225685  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 143 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2023-08-31T09:15:56-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-22-002325</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677422002325/0001206774-22-002325-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>221216348</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>127 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-22-002325</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677422002325/0001206774-22-002325-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-22-002325  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 127 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2022-08-31T08:55:16-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-21-002391</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677421002391/0001206774-21-002391-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>211225551</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>139 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-21-002391</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677421002391/0001206774-21-002391-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-21-002391  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 139 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2021-08-31T08:01:56-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-20-002650</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677420002650/0001206774-20-002650-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>201149888</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>132 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-20-002650</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677420002650/0001206774-20-002650-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-20-002650  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 132 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2020-08-31T08:14:05-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX/A" />
+      <content type="text/xml">
+        <accession-number>0001206774-19-003166</accession-number>
+        <act>40</act>
+        <amend>[Amend]</amend>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-09-06</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677419003166/0001206774-19-003166-index.htm</filing-href>
+        <filing-type>N-PX/A</filing-type>
+        <film-number>191079048</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>129 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-19-003166</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677419003166/0001206774-19-003166-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-09-06 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-19-003166  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 129 KB</summary>
+      <title>N-PX/A [Amend]  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2019-09-06T12:54:39-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-19-002993</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-09-03</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677419002993/0001206774-19-002993-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>191071244</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>129 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-19-002993</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677419002993/0001206774-19-002993-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-09-03 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-19-002993  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 129 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2019-09-03T10:43:48-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-18-002668</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2018-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677418002668/0001206774-18-002668-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>181048692</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>133 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-18-002668</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677418002668/0001206774-18-002668-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2018-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-18-002668  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 133 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2018-08-31T09:37:49-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-17-002665</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2017-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677417002665/0001206774-17-002665-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>171062193</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>185 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-17-002665</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677417002665/0001206774-17-002665-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2017-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-17-002665  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 185 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2017-08-31T09:17:35-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-16-007104</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2016-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677416007104/0001206774-16-007104-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>161861889</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>156 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-16-007104</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677416007104/0001206774-16-007104-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2016-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-16-007104  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 156 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2016-08-31T06:33:23-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-15-002949</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2015-08-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677415002949/0001206774-15-002949-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>151083736</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>371 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-15-002949</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677415002949/0001206774-15-002949-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2015-08-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-15-002949  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 371 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2015-08-31T10:08:58-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-14-002763</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2014-08-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677414002763/0001206774-14-002763-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>141073640</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>405 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-14-002763</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677414002763/0001206774-14-002763-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2014-08-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-14-002763  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 405 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2014-08-29T10:16:52-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-13-003188</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2013-08-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677413003188/0001206774-13-003188-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>131071311</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>460 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-13-003188</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677413003188/0001206774-13-003188-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2013-08-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-13-003188  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 460 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2013-08-30T10:56:02-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0001206774-12-003779</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2012-08-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000120677412003779/0001206774-12-003779-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>121057271</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>421 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001206774-12-003779</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000120677412003779/0001206774-12-003779-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2012-08-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001206774-12-003779  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 421 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2012-08-27T16:12:55-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-11-000015</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2011-08-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025711000015/0000080257-11-000015-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>111065277</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>184 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-11-000015</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025711000015/0000080257-11-000015-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2011-08-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-11-000015  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 184 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2011-08-30T13:54:11-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-10-000010</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2010-08-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025710000010/0000080257-10-000010-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>101042326</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>155 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-10-000010</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025710000010/0000080257-10-000010-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2010-08-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-10-000010  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 155 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2010-08-27T10:43:25-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-09-000013</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2009-08-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025709000013/0000080257-09-000013-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>091040804</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>163 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-09-000013</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025709000013/0000080257-09-000013-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2009-08-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-09-000013  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 163 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2009-08-27T18:42:30-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX/A" />
+      <content type="text/xml">
+        <accession-number>0000080257-09-000014</accession-number>
+        <act>40</act>
+        <amend>[Amend]</amend>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2009-08-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025709000014/0000080257-09-000014-index.htm</filing-href>
+        <filing-type>N-PX/A</filing-type>
+        <film-number>091042367</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>163 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-09-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025709000014/0000080257-09-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2009-08-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-09-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 163 KB</summary>
+      <title>N-PX/A [Amend]  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2009-08-28T12:59:15-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-09-000010</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2009-08-25</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025709000010/0000080257-09-000010-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>091034357</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>163 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-09-000010</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025709000010/0000080257-09-000010-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2009-08-25 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-09-000010  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 163 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2009-08-25T16:38:31-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX/A" />
+      <content type="text/xml">
+        <accession-number>0000080257-08-000014</accession-number>
+        <act>40</act>
+        <amend>[Amend]</amend>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2008-08-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025708000014/0000080257-08-000014-index.htm</filing-href>
+        <filing-type>N-PX/A</filing-type>
+        <film-number>081042788</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>216 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-08-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025708000014/0000080257-08-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2008-08-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-08-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 216 KB</summary>
+      <title>N-PX/A [Amend]  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2008-08-27T17:22:23-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-08-000009</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2008-08-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025708000009/0000080257-08-000009-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>081011990</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>216 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-08-000009</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025708000009/0000080257-08-000009-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2008-08-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-08-000009  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 216 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2008-08-13T11:18:58-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX/A" />
+      <content type="text/xml">
+        <accession-number>0000080257-07-000015</accession-number>
+        <act>40</act>
+        <amend>[Amend]</amend>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2007-08-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025707000015/0000080257-07-000015-index.htm</filing-href>
+        <filing-type>N-PX/A</filing-type>
+        <film-number>071084913</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>210 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-07-000015</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025707000015/0000080257-07-000015-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2007-08-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-07-000015  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 210 KB</summary>
+      <title>N-PX/A [Amend]  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2007-08-28T17:49:59-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-07-000014</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2007-08-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025707000014/0000080257-07-000014-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>071083279</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>33 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-07-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025707000014/0000080257-07-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2007-08-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-07-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 33 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2007-08-28T14:00:48-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="N-PX" />
+      <content type="text/xml">
+        <accession-number>0000080257-06-000016</accession-number>
+        <act>40</act>
+        <file-number>811-00579</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-00579&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2006-08-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/80257/000008025706000016/0000080257-06-000016-index.htm</filing-href>
+        <filing-type>N-PX</filing-type>
+        <film-number>061065733</film-number>
+        <form-name>Annual Report of proxy voting record of management investment companies</form-name>
+        <size>194 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000080257-06-000016</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/80257/000008025706000016/0000080257-06-000016-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2006-08-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000080257-06-000016  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 194 KB</summary>
+      <title>N-PX  - Annual Report of proxy voting record of management investment companies</title>
+      <updated>2006-08-30T16:28:40-04:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000080257</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=S000002087&amp;type=N-PX&amp;owner=include&amp;start=0&amp;count=40" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=S000002087&amp;type=N-PX&amp;owner=include&amp;start=0&amp;count=40&amp;output=atom" rel="self" type="application/atom+xml" />
+    <title>T. Rowe Price Growth Stock Fund, Inc. (0000080257)</title>
+    <updated>2026-12-04T00:14:32-05:00</updated>
+</feed>

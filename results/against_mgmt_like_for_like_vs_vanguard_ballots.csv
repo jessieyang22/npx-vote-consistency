@@ -1,0 +1,168 @@
+manager,topic,proposal_source,items,against,rate
+BlackRock,auditor,management,483,0.0,0.0
+BlackRock,capital,management,53,1.0,0.0189
+BlackRock,comp_plan,management,134,1.0,0.0075
+BlackRock,comp_plan,shareholder,7,0.0,0.0
+BlackRock,dei,shareholder,3,0.0,0.0
+BlackRock,director,management,4665,68.0,0.0146
+BlackRock,environment,shareholder,41,1.0,0.0244
+BlackRock,governance,management,48,2.0,0.0417
+BlackRock,governance,shareholder,63,0.0,0.0
+BlackRock,human_capital,shareholder,25,0.0,0.0
+BlackRock,m_and_a,management,16,1.0,0.0625
+BlackRock,rights_defenses,management,39,1.0,0.0256
+BlackRock,rights_defenses,shareholder,69,10.0,0.1449
+BlackRock,say_on_pay,management,487,16.0,0.0329
+BlackRock,social_other,management,1,0.0,0.0
+BlackRock,social_other,shareholder,26,1.0,0.0385
+BlackRock,sop_frequency,management,16,2.0,0.125
+Capital Group,auditor,management,163,1.0,0.0061
+Capital Group,capital,management,10,1.0,0.1
+Capital Group,comp_plan,management,48,4.0,0.0833
+Capital Group,comp_plan,shareholder,3,0.0,0.0
+Capital Group,dei,shareholder,2,0.0,0.0
+Capital Group,director,management,1639,14.0,0.0085
+Capital Group,environment,shareholder,50,1.0,0.02
+Capital Group,governance,management,31,3.0,0.0968
+Capital Group,governance,shareholder,45,26.0,0.5778
+Capital Group,human_capital,shareholder,19,1.0,0.0526
+Capital Group,m_and_a,management,4,1.0,0.25
+Capital Group,rights_defenses,management,1,0.0,0.0
+Capital Group,rights_defenses,shareholder,11,6.0,0.5455
+Capital Group,say_on_pay,management,162,25.0,0.1543
+Capital Group,social_other,shareholder,27,2.0,0.0741
+Capital Group,sop_frequency,management,11,2.0,0.1818
+Dimensional,auditor,management,456,0.0,0.0
+Dimensional,capital,management,59,1.0,0.0169
+Dimensional,comp_plan,management,138,26.0,0.1884
+Dimensional,comp_plan,shareholder,8,4.0,0.5
+Dimensional,dei,shareholder,3,0.0,0.0
+Dimensional,director,management,4437,263.0,0.0593
+Dimensional,environment,management,3,0.0,0.0
+Dimensional,environment,shareholder,73,0.0,0.0
+Dimensional,governance,management,82,9.0,0.1098
+Dimensional,governance,shareholder,93,11.0,0.1183
+Dimensional,human_capital,shareholder,20,0.0,0.0
+Dimensional,m_and_a,management,24,2.0,0.0833
+Dimensional,rights_defenses,management,10,0.0,0.0
+Dimensional,rights_defenses,shareholder,16,9.0,0.5625
+Dimensional,say_on_pay,management,461,68.0,0.1475
+Dimensional,social_other,shareholder,43,0.0,0.0
+Dimensional,sop_frequency,management,15,13.0,0.8667
+Fidelity,auditor,management,483,0.0,0.0
+Fidelity,capital,management,53,3.0,0.0566
+Fidelity,comp_plan,management,133,5.0,0.0376
+Fidelity,comp_plan,shareholder,8,1.0,0.125
+Fidelity,dei,shareholder,3,0.0,0.0
+Fidelity,director,management,4686,44.0,0.0094
+Fidelity,environment,shareholder,74,0.0,0.0
+Fidelity,governance,management,76,6.0,0.0789
+Fidelity,governance,shareholder,94,11.0,0.117
+Fidelity,human_capital,shareholder,20,0.0,0.0
+Fidelity,m_and_a,management,25,2.0,0.08
+Fidelity,rights_defenses,management,10,0.0,0.0
+Fidelity,rights_defenses,shareholder,16,9.0,0.5625
+Fidelity,say_on_pay,management,489,14.0,0.0286
+Fidelity,social_other,shareholder,43,0.0,0.0
+Fidelity,sop_frequency,management,16,2.0,0.125
+Invesco,auditor,management,486,1.0,0.0021
+Invesco,capital,management,59,0.0,0.0
+Invesco,comp_plan,management,142,6.0,0.0423
+Invesco,comp_plan,shareholder,8,2.0,0.25
+Invesco,dei,shareholder,3,0.0,0.0
+Invesco,director,management,4719,49.0,0.0104
+Invesco,environment,management,3,0.0,0.0
+Invesco,environment,shareholder,74,1.0,0.0135
+Invesco,governance,management,83,5.0,0.0602
+Invesco,governance,shareholder,94,38.0,0.4043
+Invesco,human_capital,shareholder,20,0.0,0.0
+Invesco,m_and_a,management,25,1.0,0.04
+Invesco,rights_defenses,management,10,0.0,0.0
+Invesco,rights_defenses,shareholder,16,9.0,0.5625
+Invesco,say_on_pay,management,492,50.0,0.1016
+Invesco,social_other,shareholder,43,3.0,0.0698
+Invesco,sop_frequency,management,16,2.0,0.125
+JPMorgan,auditor,management,60,0.0,0.0
+JPMorgan,capital,management,3,0.0,0.0
+JPMorgan,comp_plan,management,11,1.0,0.0909
+JPMorgan,dei,shareholder,2,0.0,0.0
+JPMorgan,director,management,561,2.0,0.0036
+JPMorgan,environment,shareholder,13,0.0,0.0
+JPMorgan,governance,management,6,5.0,0.8333
+JPMorgan,governance,shareholder,18,1.0,0.0556
+JPMorgan,human_capital,shareholder,7,1.0,0.1429
+JPMorgan,m_and_a,management,1,0.0,0.0
+JPMorgan,rights_defenses,management,2,0.0,0.0
+JPMorgan,rights_defenses,shareholder,2,0.0,0.0
+JPMorgan,say_on_pay,management,59,2.0,0.0339
+JPMorgan,say_on_pay,shareholder,1,1.0,1.0
+JPMorgan,social_other,shareholder,16,2.0,0.125
+JPMorgan,sop_frequency,management,3,1.0,0.3333
+Schwab,auditor,management,486,0.0,0.0
+Schwab,capital,management,59,0.0,0.0
+Schwab,capital,shareholder,1,1.0,1.0
+Schwab,comp_plan,management,140,3.0,0.0214
+Schwab,comp_plan,shareholder,7,0.0,0.0
+Schwab,dei,shareholder,8,0.0,0.0
+Schwab,director,management,4680,123.0,0.0263
+Schwab,environment,shareholder,46,0.0,0.0
+Schwab,governance,management,76,8.0,0.1053
+Schwab,governance,shareholder,72,8.0,0.1111
+Schwab,human_capital,shareholder,25,0.0,0.0
+Schwab,m_and_a,management,16,0.0,0.0
+Schwab,rights_defenses,management,34,1.0,0.0294
+Schwab,rights_defenses,shareholder,72,11.0,0.1528
+Schwab,say_on_pay,management,492,40.0,0.0813
+Schwab,social_other,shareholder,37,1.0,0.027
+Schwab,sop_frequency,management,17,2.0,0.1176
+State Street,auditor,management,461,0.0,0.0
+State Street,capital,management,59,1.0,0.0169
+State Street,comp_plan,management,134,4.0,0.0299
+State Street,comp_plan,shareholder,7,0.0,0.0
+State Street,dei,shareholder,3,0.0,0.0
+State Street,director,management,4415,166.0,0.0376
+State Street,environment,management,3,0.0,0.0
+State Street,environment,shareholder,65,0.0,0.0
+State Street,governance,management,79,25.0,0.3165
+State Street,governance,shareholder,88,13.0,0.1477
+State Street,human_capital,shareholder,20,2.0,0.1
+State Street,m_and_a,management,23,0.0,0.0
+State Street,rights_defenses,management,9,0.0,0.0
+State Street,rights_defenses,shareholder,16,9.0,0.5625
+State Street,say_on_pay,management,467,23.0,0.0493
+State Street,social_other,shareholder,39,6.0,0.1538
+State Street,sop_frequency,management,16,2.0,0.125
+T. Rowe Price,auditor,management,48,0.0,0.0
+T. Rowe Price,capital,management,5,0.0,0.0
+T. Rowe Price,comp_plan,management,17,1.0,0.0588
+T. Rowe Price,director,management,427,31.0,0.0726
+T. Rowe Price,environment,management,1,0.0,0.0
+T. Rowe Price,environment,shareholder,18,0.0,0.0
+T. Rowe Price,governance,management,7,0.0,0.0
+T. Rowe Price,governance,shareholder,14,1.0,0.0714
+T. Rowe Price,human_capital,shareholder,9,0.0,0.0
+T. Rowe Price,rights_defenses,management,2,0.0,0.0
+T. Rowe Price,rights_defenses,shareholder,5,3.0,0.6
+T. Rowe Price,say_on_pay,management,46,1.0,0.0217
+T. Rowe Price,social_other,shareholder,14,1.0,0.0714
+T. Rowe Price,sop_frequency,management,3,0.0,0.0
+Vanguard,auditor,management,494,0.0,0.0
+Vanguard,capital,management,83,1.0,0.012
+Vanguard,capital,shareholder,1,1.0,1.0
+Vanguard,comp_plan,management,145,3.0,0.0207
+Vanguard,comp_plan,shareholder,9,0.0,0.0
+Vanguard,dei,shareholder,9,0.0,0.0
+Vanguard,director,management,4829,28.0,0.0058
+Vanguard,environment,management,3,0.0,0.0
+Vanguard,environment,shareholder,76,0.0,0.0
+Vanguard,governance,management,92,2.0,0.0217
+Vanguard,governance,shareholder,97,7.0,0.0722
+Vanguard,human_capital,shareholder,30,0.0,0.0
+Vanguard,m_and_a,management,32,3.0,0.0938
+Vanguard,rights_defenses,management,38,2.0,0.0526
+Vanguard,rights_defenses,shareholder,79,15.0,0.1899
+Vanguard,say_on_pay,management,501,8.0,0.016
+Vanguard,say_on_pay,shareholder,1,1.0,1.0
+Vanguard,social_other,management,6,2.0,0.3333
+Vanguard,social_other,shareholder,52,0.0,0.0
+Vanguard,sop_frequency,management,19,3.0,0.1579
